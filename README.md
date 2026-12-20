@@ -6,6 +6,14 @@ This is Project 1 from a Dapp University-style blockchain portfolio: ship a real
 
 **[Live Demo](https://vowful-huckle-c44n.here.now/)** — runs in Interactive Demo Mode by default, and supports injected wallet connect on Base Sepolia / Ethereum Sepolia.
 
+## Verified Testnet Deployment (Ethereum Sepolia)
+
+**Ethereum Sepolia testnet, chain ID 11155111** — not mainnet.
+
+- **Network:** Ethereum Sepolia testnet (Chain ID `11155111`) — source-verified (exact match on Sourcify & Blockscout); nothing is deployed to mainnet.
+- **LaunchToken (Aperture / APTR):** `0x266CC363dA6E3ca6f594Aad9E4830450B48b7dCc` — [View verified contract on Blockscout](https://eth-sepolia.blockscout.com/address/0x266CC363dA6E3ca6f594Aad9E4830450B48b7dCc?tab=contract)
+- **TokenPresale:** `0x8852a0f83BA1d4824D30f50Ce77c294EcC56aCA4` — [View verified contract on Blockscout](https://eth-sepolia.blockscout.com/address/0x8852a0f83BA1d4824D30f50Ce77c294EcC56aCA4?tab=contract)
+
 ## What this repo shows
 
 - Solidity `^0.8.24` with OpenZeppelin Contracts v5.7
