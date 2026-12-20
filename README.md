@@ -4,6 +4,8 @@ Portfolio-grade token launch kit for freelance Web3 work: a capped ERC-20, a pro
 
 This is Project 1 from a Dapp University-style blockchain portfolio: ship a real use case (token + crowdsale), test the revert paths, and give clients a page they can click through.
 
+**[Live Demo](https://vowful-huckle-c44n.here.now/)** — runs in Interactive Demo Mode by default, and supports injected wallet connect on Base Sepolia / Ethereum Sepolia.
+
 ## What this repo shows
 
 - Solidity `^0.8.24` with OpenZeppelin Contracts v5.7
